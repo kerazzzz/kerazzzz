@@ -1,20 +1,28 @@
 <h1 align="center">Hi 👋</h1>
 <h3 align="center">QA Automation Engineer | Katalon · Playwright · AI-Assisted Test Design</h3>
 <p align="center">📩 Open to QA Automation, SDET and Software Testing roles</p>
+
 ---
-🔨 Current Project: AI-Assisted Test Case Generator
-A workflow built on custom Cursor rules and skills that turns Jira requirements and Figma designs into manual test cases.
-Traces expected results to Jira requirements and Figma screens
-Checks acceptance-criteria, field, risk and negative-path coverage
-Blocks unsupported or invented test steps
-Uses independent review gates and controlled revision cycles
-🧪 What I've Worked On
-Performed automation, regression, end-to-end and smoke testing of enterprise healthcare web applications using Katalon, with execution in Katalon TestOps
-Maintained Playwright automation scripts and analyzed Playwright and Katalon reports to find root causes of failures and flaky tests
-Supported test execution and reporting through GitLab and Katalon TestOps, and turned technical handover sessions into QA documentation
-Collaborated with an India-based team to develop automation scripts
-Built reusable test components and dynamic test data
-🛠️ Skills & Tools
+
+### 🔨 Current Project: AI-Assisted Test Case Generator
+
+A workflow built on custom Cursor rules and skills that turns **Jira requirements and Figma designs** into manual test cases.
+
+- Traces expected results to Jira requirements and Figma screens
+- Checks acceptance-criteria, field, risk and negative-path coverage
+- Blocks unsupported or invented test steps
+- Uses independent review gates and controlled revision cycles
+
+### 🧪 What I've Worked On
+
+- Performed automation, regression, end-to-end and smoke testing of enterprise healthcare web applications using Katalon, with execution in Katalon TestOps
+- Maintained Playwright automation scripts and analyzed Playwright and Katalon reports to find root causes of failures and flaky tests
+- Supported test execution and reporting through GitLab and Katalon TestOps, and turned technical handover sessions into QA documentation
+- Collaborated with an India-based team to develop automation scripts
+- Built reusable test components and dynamic test data
+
+### 🛠️ Skills & Tools
+
 <p>
   <img src="https://github.com/katalon-studio.png" width="44" height="44" alt="Katalon" title="Katalon" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="44" height="44" alt="Playwright" title="Playwright" />
