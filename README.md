@@ -37,3 +37,25 @@ A workflow built on custom Cursor rules and skills that turns **Jira requirement
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" title="MySQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="44" height="44" alt="Gradle" title="Gradle" />
 </p>
+
+
+
+### 📊 GitHub Stats
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kerazzzz&show_icons=true&locale=en&la… alt="Top languages" />
+</p>
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kerazzzz&show_icons=true&locale=en" alt="GitHub stats" />
+</p>
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kerazzzz" alt="GitHub streak" />
+</p>
