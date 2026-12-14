@@ -1,121 +1,161 @@
-Hi, I'm a QA Automation Engineer 👋
+<h1 align="center">Hi👋</h1>
 
-QA Automation Engineer | Software Testing | Katalon | Playwright
-
-📩 Open to QA Automation, SDET, and Software Testing opportunities.
-
-I work in software quality assurance, with hands-on experience in manual testing and UI automation for enterprise healthcare applications. My work includes designing and executing test cases, automating end-to-end workflows, maintaining regression suites, and investigating application and test failures.
-
-I'm also exploring AI-assisted approaches to test engineering, particularly generating and reviewing test cases from Jira requirements and Figma designs.
-
-🔨 Currently Working On
-AI-Assisted Test Case Generation
-
-Developing an AI-assisted workflow that uses Jira requirements and Figma designs as inputs for structured manual test-case generation.
-
-The workflow focuses on:
-
-Extracting requirements, acceptance criteria, and user flows.
-Generating test scenarios and detailed manual test cases.
-Maintaining traceability between test cases, Jira requirements, and Figma designs.
-Reviewing functional, negative, and edge-case coverage.
-Validating test steps against available requirement and design evidence.
-Using structured review stages to identify gaps and improve generated test cases.
-
-The goal is to reduce repetitive test-design work while keeping test cases traceable, reviewable, and grounded in documented requirements.
-
-🧪 About Me
-Experience testing enterprise healthcare web applications.
-Hands-on experience with manual functional, regression, and exploratory testing.
-Design and execute test cases based on requirements and acceptance criteria.
-Build and maintain UI automation using Katalon, Groovy, and Playwright.
-Develop reusable automation components and test flows.
-Work with dynamic test data and investigate automation failures.
-Analyze test execution reports and identify flaky tests and failure causes.
-Use Jira, GitLab, and Katalon TestOps in QA workflows.
-Explore AI-assisted test engineering and test documentation.
-🛠️ Skills & Tools
-Test Automation & Testing
-
-<p align="left">
-<a href="https://katalon.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/katalon/00B282" width="45" height="45" alt="Katalon" title="Katalon"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://playwright.dev/" target="_blank">
-<img src="https://cdn.simpleicons.org/playwright/2EAD33" width="45" height="45" alt="Playwright" title="Playwright"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.postman.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/postman/FF6C37" width="45" height="45" alt="Postman" title="Postman"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.atlassian.com/software/jira" target="_blank">
-<img src="https://cdn.simpleicons.org/jira/0052CC" width="45" height="45" alt="Jira" title="Jira"/>
-</a>
-</p>
-
-Programming Languages
-
-<p align="left">
-<a href="https://groovy-lang.org/" target="_blank">
-<img src="https://cdn.simpleicons.org/apachegroovy/4298B8" width="45" height="45" alt="Groovy" title="Groovy"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.python.org/" target="_blank">
-<img src="https://cdn.simpleicons.org/python/3776AB" width="45" height="45" alt="Python" title="Python"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.typescriptlang.org/" target="_blank">
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="45" height="45" alt="TypeScript" title="TypeScript"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" height="45" alt="JavaScript" title="JavaScript"/>
-</a>
-</p>
-
-Development & Collaboration Tools
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/git/F05032" width="45" height="45" alt="Git" title="Git"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://about.gitlab.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/gitlab/FC6D26" width="45" height="45" alt="GitLab" title="GitLab"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://gradle.org/" target="_blank">
-<img src="https://cdn.simpleicons.org/gradle/02303A" width="45" height="45" alt="Gradle" title="Gradle"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" height="45" alt="MySQL" title="MySQL"/>
-</a>
-</p>
-
-🚀 Experience & Projects
-Healthcare Application Testing: Tested patient and provider portal workflows through manual and automated testing.
-UI Test Automation: Developed and maintained automated test cases using Katalon, Groovy, and Playwright.
-Reusable Automation Components: Created reusable test flows and dynamic test data to support regression testing.
-AI-Assisted Test Engineering: Developed a workflow for generating structured test cases from Jira requirements and Figma designs.
-Test Execution & Reporting: Worked with GitLab and Katalon TestOps for automated execution and test reporting.
-QA Documentation: Prepared test cases, defect reports, and reusable product documentation from requirements and technical handovers.
-📊 GitHub Stats
+ 
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerazzzz&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+  📩 Open to QA Automation, SDET & Software Testing Opportunities
 </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=kerazzzz&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-</p>
+ 
+
+<h3 align="center">
+  QA Automation Engineer | AI-Assisted Test Case Generation | Katalon & Playwright
+</h3>
+
+ 
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kerazzzz&theme=transparent&hide_border=true" alt="GitHub streak" />
+  QA Automation Engineer specializing in test automation and AI-assisted quality engineering.
+  Experienced with Katalon and Playwright, with strong programming and system design skills and
+  a focus on building reliable, maintainable testing solutions.
 </p>
 
+ 
+
 <p align="center">
-<i>Focused on software quality, reliable automation, and practical test engineering.</i>
+  <img src="https://komarev.com/ghpvc/?username=kerazzzz&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+ 
+
+---
+
+ 
+
+### 🔨 Currently Working On
+
+ 
+
+#### AI-Assisted Test Case Generator
+
+ 
+
+I am developing an **AI-assisted test engineering workflow** that converts **Jira requirements and Figma designs** into detailed, traceable, and review-ready manual test cases.
+
+ 
+
+The workflow uses custom **Cursor rules, skills, review stages, and validation tools** to:
+
+ 
+
+- Extract requirements, acceptance criteria, user flows, and design evidence
+- Generate structured test scenarios and executable manual test cases
+- Trace expected results back to Jira requirements and Figma screens
+- Check acceptance-criteria, field, risk, and negative-path coverage
+- Prevent unsupported or invented test steps
+- Run independent review gates and controlled revision cycles
+- Produce consistent QA artifacts that testers can execute without guessing
+
+ 
+
+The goal is to make test design **faster, evidence-based, repeatable, and scalable** without sacrificing coverage or review quality.
+
+ 
+
+---
+
+ 
+
+### 🧪 About Me
+
+ 
+
+- 💼 Hands-on experience testing **enterprise healthcare web applications**
+- 🧠 Created an **AI-assisted Jira + Figma test-case generation pipeline**
+- 📋 Experienced in **manual functional and regression testing**, including requirement analysis, test-case design, execution, and defect reporting
+- 🤖 Build and maintain UI automation using **Katalon, Groovy, and Playwright**
+- 🧩 Create reusable test flows and dynamic test data for reliable regression coverage
+- 🔍 Investigate failures across scripts, test data, environments, and application behavior
+
+ 
+
+---
+
+ 
+
+### 🛠️ Skills & Tools
+
+ 
+
+<p align="center">
+  <a href="https://katalon.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/katalon/katalon-original.svg" width="48" height="48" alt="Katalon" title="Katalon" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://playwright.dev/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" title="Playwright" />
+  </a>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Katalon-00B282?style=for-the-badge&logo=katalon&logoColor=white" alt="Katalon" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+ 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+</p>
+
+ 
+
+---
+
+ 
+
+### 🚀 What I've Worked On
+
+ 
+
+- Designed an AI-assisted system that generates evidence-based manual test cases from Jira and Figma
+- Automated end-to-end patient and provider portal workflows
+- Built reusable Katalon/Groovy components for maintainable regression testing
+- Analyzed Playwright and Katalon reports to identify flaky tests and root causes
+- Supported automated execution and reporting through GitLab and Katalon TestOps
+- Created manual test coverage from requirements, acceptance criteria, and design evidence
+- Developed an AI-assisted QA pipeline for structured, traceable, and reviewable test cases
+- Produced QA documentation and reusable product knowledge from technical handover sessions
+
+ 
+
+---
+
+ 
+
+### 📊 GitHub Stats
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kerazzzz&show_icons=true&locale=en&la… alt="Top languages" />
+</p>
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kerazzzz&show_icons=true&locale=en" alt="GitHub stats" />
+</p>
+
+ 
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kerazzzz" alt="GitHub streak" />
 </p>
